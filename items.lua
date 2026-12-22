@@ -24215,6 +24215,9 @@ PlaceObj('ModItemFolder', {
 					'Unit', "Scissorhands",
 				}),
 				PlaceObj('UnitEvoInstance', {
+					'Unit', "Scissorhands_Nesting",
+				}),
+				PlaceObj('UnitEvoInstance', {
 					'Unit', "Scissorhands_Brute",
 					'Tier', 2,
 				}),

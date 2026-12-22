@@ -479,7 +479,7 @@ end
 
 --Input: evo_pivot[unit_id] output: evo unit list
 function Build_evo_pivot()
-	Bkob_Log("Building Evo Pivot")
+	--Bkob_Log("Building Evo Pivot")
 	EE_evo_pivot = {}
 	local chains = #Presets.UnitClassChain.Default
 	for i=1, chains do
@@ -499,12 +499,12 @@ function Build_evo_pivot()
 			end
 		end
 	end
-	Bkob_Log("Done building evo pivot table")
+	--Bkob_Log("Done building evo pivot table")
 end
 
 --Input: tier_pivot[unit_id] output: tier number
 function Build_tier_pivot()
-	Bkob_Log("Building tier tier pivot table ")
+	--Bkob_Log("Building tier tier pivot table ")
 	EE_tier_pivot = {}
 	local chains = #Presets.UnitClassChain.Default
 	for i=1, chains do
@@ -519,7 +519,7 @@ function Build_tier_pivot()
 			end
 		end
 	end
-	Bkob_Log("Done building tier pivot table")
+	--Bkob_Log("Done building tier pivot table")
 end
 
 
